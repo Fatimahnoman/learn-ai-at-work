@@ -84,6 +84,35 @@ On the way you pass three finish lines, each a real place to stop with finished 
 
 **You learn by doing.** The book explains the ideas. This bootcamp is where you use them, on one company's real-looking work, in Claude. Every step ends with something you made, checked and kept.
 
+## Career Guide 2027: where this bootcamp can take you
+
+<a href="https://agentfactory.panaversity.org/career-guide/"><img src="assets/career-guide-2027.jpg" alt="Cover of the Career Guide 2027, Powerful Combinations for the AI Era: AI plus your field plus experience. An experienced professional, a young person with a laptop, and a parent with a child stand on a road that leads to a city at sunrise" width="720"></a>
+
+> **Make AI your foundation.**<br>
+> **Make domain expertise your specialization.**<br>
+> **Make experience your advantage.**<br>
+> **Make solving real problems your career.**
+
+Panaversity's free guide is for seasoned professionals, those starting their careers, and parents. Here it is in one minute:
+
+1. **What is changing.** AI now does the routine part of many jobs, and beginners feel it first. A degree alone is no longer enough, and neither is experience alone.
+2. **What to do about it.** Combine AI with a field you know well, then add experience.
+3. **How far to go.** Level 1 is using and managing AI in your own field, with no coding. It is for everyone. Level 2 is building AI that other people use.
+4. **Where it leads.** You can be excellent in your own profession, work with clients as an engineer, or start a company.
+5. **How to begin.** In 90 days, finish one small piece of work that another person uses. You can start free.
+
+**Where this bootcamp fits.** This bootcamp is **Level 1**, and the first of the eight. It needs no coding and nothing before it. You bring your field, and learn to give AI Workers whole jobs, check them and answer for the result. Many people can stop here and be very good at their profession.
+
+**[Read the Career Guide](https://agentfactory.panaversity.org/career-guide/)** or **[download the PDF](https://agentfactory.panaversity.org/downloads/career-guide.pdf)** to share with family and friends.
+
+## Three layers of AI, and the next one: where this bootcamp fits
+
+As of December 2026, OpenAI and Anthropic ship the same three layers of AI product: **chat** (ChatGPT, Claude), **proactive** (OpenAI Dots, Claude Duet) and **hands-on** (OpenAI Skydive, Claude in Chrome). The fourth, **physical**, is our forecast for 2027 and beyond. These layers are the map that ties all the Panaversity bootcamps together, from using AI at work to building workers that run machines.
+
+<img src="assets/three-layers-here.png" alt="The Three Layers of AI, and the Next One, with Put AI Workers to Work marked: Use it on layer 1, Manage it on layer 2, Govern it on layer 3. From the top: layer 4, Physical, a forecast for 2027 and beyond, where AI runs machines, robots and devices and only a person restarts after a stop (Anthropic's Model Hardware Standard, in research preview); layer 3, Hands-on, where AI works a computer or browser signed in as you (OpenAI Skydive, Claude in Chrome); layer 2, Proactive, where AI comes to you first within standing rules you set (OpenAI Dots, Claude Duet); layer 1, Chat, where you ask or hand over a task (ChatGPT, Claude). A band at the foot: in every layer, people set the limits, AI acts within them, and people stay accountable." width="100%">
+
+**This bootcamp:** you **use** layer 1, chat, **manage** layer 2, work that runs without you, and **govern** layer 3 with the authority envelope, as the manager of AI Workers. The key difference: hands-on tools act **as you**; the AI Workers that businesses build act **as themselves**, with their own identity, written limits and a named owner. In every layer, people set the limits, AI acts within them, and people stay accountable. Read the full map in the book: [Three Layers and the Next One](https://agentfactory.panaversity.org/three-layers/).
+
 ## The big idea: outcome as a service
 
 Clients and employers don't pay for the software you use. They pay for work that is done, and done right. In a [short keynote](https://www.facebook.com/share/v/1FLUJtzSXp/) in December 2026, the innovation strategist Shawn Kanungo argued that customers want to pay for "outcomes," that software is going headless (you tell an AI agent the goal, and it uses the software for you), and that AI is moving from answering prompts to working "always on in the background." That is one speaker's view, not proof, but *The AI Agent Factory* makes [outcome as a service](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#outcome-as-a-service-the-theme-of-this-book) its main theme.
@@ -120,7 +149,7 @@ The stages overlap, because checking runs through every step, but each one needs
 
 ## Desired outcomes
 
-The book and all seven Panaversity bootcamps share four [desired outcomes](docs/desired-outcomes.md), modelled on Singapore's [Desired Outcomes of Education](https://www.moe.gov.sg/education-in-sg/desired-outcomes). You should finish as **a self-directed learner**, **a confident AI-native professional**, **a builder who contributes** and **a responsible steward of AI**. In this bootcamp, that means you can: delegate a whole job to AI, check every claim, write the brief, checks and limits a manager needs, and run work that continues without you. [Desired outcomes](docs/desired-outcomes.md) shows how this bootcamp builds each one, and where this bootcamp sits among the others.
+The book and all eight Panaversity bootcamps share four [desired outcomes](docs/desired-outcomes.md), modelled on Singapore's [Desired Outcomes of Education](https://www.moe.gov.sg/education-in-sg/desired-outcomes). You should finish as **a self-directed learner**, **a confident AI-native professional**, **a builder who contributes** and **a responsible steward of AI**. In this bootcamp, that means you can: delegate a whole job to AI, check every claim, write the brief, checks and limits a manager needs, and run work that continues without you. [Desired outcomes](docs/desired-outcomes.md) shows how this bootcamp builds each one, and where this bootcamp sits among the others.
 
 ## Take charge of your own learning
 
@@ -382,7 +411,7 @@ Write `Fast track` and your first-round scores at the top of each step's `NOTES.
 
 This bootcamp is hands-on preparation, not a copy of the exam. Use [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/) and Anthropic's official [CCAO-F exam guide, version 1.1](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) (effective 7 December 2026) for the exam itself, and this map to find where you practised each of its six areas, called domains. The **[skill-by-skill map](docs/ccao-f-skills-map.md)** goes further: for each of the guide's 21 skills, the step and instruction where you practise it, the file that proves it, and how it is assessed.
 
-Doing the work and passing a timed exam are two different skills, so the bootcamp trains both. Every step from 1 to 27 ends with **practice questions** written in the CCAO-F 1.1 style (10 to 17 a step, enough to cover what the step teaches, 347 in all, spread across the six domains in about the exam's weights), each with its answer, its exam domain and the book section to read if you miss it. Every step from 1 to 23 except step 10 asks you to do the book's **Check yourself** round on your own and record your score in each domain. Three exam-preparation steps then work through the book's [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/) and its two sample exams. [Step 25](step-25-know-the-exam/) teaches the exams and how their questions think, checks you have done each practice task the guide asks for in Claude, and measures your starting point with the [Basic Concepts sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/basic-sample-exam/) and a first sitting of the [PCAO-F sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/sample-exam/). [Step 26](step-26-revise-weak-domains/) revises your weakest domains skill by skill, with practice questions whose keys you check against the book, a timed pace drill, and a live drill of Claude's features (choosing the right one for a job, and finding which layer of a project changed an answer). [Step 27](step-27-timed-practice/) has you sit the sample exam and check your sittings against its readiness gate (two sittings in a row at 85 percent or better, with no domain under 75 percent). Because those sittings reuse the same questions, it ends with two 70-question mocks built to the CCAO-F 1.1 guide's own domains and weights, on questions you have never seen, before you decide which exam to book.
+Doing the work and passing a timed exam are two different skills, so the bootcamp trains both. Every step from 1 to 27 ends with **practice questions** written in the CCAO-F 1.1 style (10 to 17 a step, enough to cover what the step teaches, 350 in all, spread across the six domains in about the exam's weights), each with its answer, its exam domain and the book section to read if you miss it. Every step from 1 to 23 except step 10 asks you to do the book's **Check yourself** round on your own and record your score in each domain. Three exam-preparation steps then work through the book's [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/) and its two sample exams. [Step 25](step-25-know-the-exam/) teaches the exams and how their questions think, checks you have done each practice task the guide asks for in Claude, and measures your starting point with the [Basic Concepts sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/basic-sample-exam/) and a first sitting of the [PCAO-F sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/sample-exam/). [Step 26](step-26-revise-weak-domains/) revises your weakest domains skill by skill, with practice questions whose keys you check against the book, a timed pace drill, and a live drill of Claude's features (choosing the right one for a job, and finding which layer of a project changed an answer). [Step 27](step-27-timed-practice/) has you sit the sample exam and check your sittings against its readiness gate (two sittings in a row at 85 percent or better, with no domain under 75 percent). Because those sittings reuse the same questions, it ends with two 70-question mocks built to the CCAO-F 1.1 guide's own domains and weights, on questions you have never seen, before you decide which exam to book.
 
 | CCAO-F domain | Weight | Main steps | Also in |
 | --- | --- | --- | --- |
@@ -459,15 +488,17 @@ When you finish this bootcamp and pass PCAO-F, you have a choice:
 
   Prepare with chapters 12 to 15 of the book, then take Part I's own [Step 00 readiness check](https://github.com/panaversity/learn-mcp/tree/main/step-00-readiness-check), which tests each of these and tells you what to read for any gap. After Part I comes [Build and Sell Self Improving AI Workers: The CCDV-F Bootcamp Part II](https://github.com/panaversity/learn-self-improving-workers), which builds a self-improving AI Worker and prepares you for CCDV-F.
 
-- **Found a company.** If you want to start your own AI-native company, go to **[The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup)**. It needs no other program first and teaches the building it uses, and its Parts II to IV take your company's AI Worker further, into the physical world in Part IV ([the seven bootcamps](#the-panaversity-programs)).
+- **Found a company.** If you want to start your own AI-native company, go to **[The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup)**. It needs no other program first and teaches the building it uses, and its Parts II to IV take your company's AI Worker further, into the physical world in Part IV ([all the bootcamps](#the-panaversity-programs)).
+
+- **Defend a company.** If cyber security interests you, go to **[AI vs. AI](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity)**. It needs no other program first and teaches networking from zero, but you must be able to read simple code, so take its Step 00 before you decide. You build a company network, attack it only in your own lab, and build the AI Worker that defends it.
 
 **Don't just study AI. Put AI to work.**
 
 ## The Panaversity programs
 
-Seven hands-on bootcamps follow *[The AI Agent Factory](https://agentfactory.panaversity.org/)*, each built in your own GitHub fork. They are one path, not seven separate courses: together they take you from managing AI Workers, to building them, to making them improve, to founding a company on them, to workers that act on their own, connect to anyone and act in the physical world.
+Eight hands-on bootcamps follow *[The AI Agent Factory](https://agentfactory.panaversity.org/)*, each built in your own GitHub fork. Seven are one path, not separate courses: together they take you from managing AI Workers, to building them, to making them improve, to founding a company on them, to workers that act on their own, connect to anyone and act in the physical world. The eighth stands alone: [AI vs. AI](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity) teaches you to defend any company, and the AI Workers it runs, with AI.
 
-### Seven bootcamps, one path
+### Eight bootcamps: one path, and one that stands alone
 
 ```mermaid
 flowchart LR
@@ -478,11 +509,13 @@ flowchart LR
   B5["5. Ambient AI Workers (Academy Part II)"]
   B6["6. Composable AI Workers (Academy Part III)"]
   B7["7. Physical AI Workers (Academy Part IV)"]
+  B8["8. AI vs. AI Cyber Defense (PCCD-F, CCNA, SecAI+)"]
   B1 --> B2 --> B3
   B4 --> B5 --> B6 --> B7
   B1 -.-> B4
   B3 -. "with Labs 33 and 34" .-> B5
   B3 -.-> B4
+  B2 -. "helpful, not required" .-> B8
   classDef here fill:#cce3fd,stroke:#1f6feb,stroke-width:3px
   class B1 here
 ```
@@ -494,8 +527,9 @@ Pick the route that fits your goal:
 - **Founder route:** bootcamps 4, 5, 6 and 7, the Academy's four parts. You build your own AI-native company and pass PCSF-F, PCSF-P and PCPAI-F. Bootcamp 4 needs no other program first.
 - **Builder to founder:** after bootcamp 3 and the book's Labs 33 and 34, join the founder route at bootcamp 5, or start the Academy at bootcamp 4.
 - **Physical AI engineers:** robotics, embedded and factory engineers may enter bootcamp 7 directly through its Step 00b.
+- **Security route:** bootcamp 8, on its own or after any other. You defend a company's network, systems, people and AI with AI, and pass PCCD-F, then CCNA and SecAI+.
 
-**What stays the same in all seven.** You fork the bootcamp, clone it with GitHub Desktop, and build with a coding agent (Claude, with alternatives each bootcamp names) that never commits or pushes: you read every diff, commit, tag and push yourself. Every bootcamp teaches with [Read, Build, Defend](https://agentfactory.panaversity.org/how-to-use-this-book/#the-panaversity-ai-learning-framework-read-build-defend) and shares the same four desired outcomes. The AI Examination Board grades your submissions, and its grades feed one consolidated [Official All Pakistan AI Talent Ranking](https://github.com/panaversity/learn-mcp/blob/main/RANKING.md).
+**What stays the same in all eight.** You fork the bootcamp, clone it with GitHub Desktop, and build with a coding agent (Claude, with alternatives each bootcamp names) that never commits or pushes: you read every diff, commit, tag and push yourself. Every bootcamp teaches with [Read, Build, Defend](https://agentfactory.panaversity.org/how-to-use-this-book/#the-panaversity-ai-learning-framework-read-build-defend) and shares the same four desired outcomes. The AI Examination Board grades your submissions, and its grades feed one consolidated [Official All Pakistan AI Talent Ranking](https://github.com/panaversity/learn-mcp/blob/main/RANKING.md).
 
 **What carries forward.** Your forks sit side by side, and later bootcamps build on earlier work: the briefing and checking habits of bootcamp 1 become tests and evals in bootcamp 2; bootcamp 2's MCP server is the tool your AI Worker uses in bootcamp 3; and Ledger Desk, the Academy's worked example of an AI-native company, is the same company whose worker becomes ambient in bootcamp 5, composable in bootcamp 6 and physical in bootcamp 7.
 
@@ -508,8 +542,9 @@ Pick the route that fits your goal:
 | 5 | [Build Serverless Ambient AI Workers: Keep the Worker, Change the Model (The AI-Native Founders Academy Part II)](https://github.com/panaversity/learn-ambient-ai-workers) | Founders after the Academy, or builders after bootcamp 3 and the book's Labs 33 and 34 | Make the Ledger Desk worker ambient: it holds standing duties, acts on its own only where the owner has allowed it, has its own identity, browser and computer, keeps every rule when its model changes, and is benchmarked honestly against the market's reference product | PCSF-F (Domain 9) |
 | 6 | [Build Composable AI Workers: Run Anywhere, Connect to Anyone (The AI-Native Founders Academy Part III)](https://github.com/panaversity/learn-composable-ai-workers) | Graduates of the Academy Part II | Take the ambient worker apart into bricks with contracts you own, run it on a Claude or an open runtime proved with the same golden set, connect it to other workers and to another company's agent over A2A, reach people on WhatsApp, take and make payments through agents, and hand it over to a client | PCSF-P |
 | 7 | [Build Physical AI Workers Ready for the Model Hardware Standard: AI-Native Factories, Robots and Humanoids in 2027 and Beyond (The AI-Native Founders Academy Part IV)](https://github.com/panaversity/learn-physical-ai) | Graduates of the Academy Part III, or robotics, embedded and factory engineers through Step 00b | Give the worker a body: sensors and actuators behind three checks, a driver and reference file in the MHS shape, a small factory line, a site of many devices behind a gateway, and production firmware in Rust | PCPAI-F |
+| 8 | [AI vs. AI in the Hackpocalypse: Hands-On Ethical Hacking and Cyber Defense](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity) | Anyone who can read simple code and passes its Step 00; no other bootcamp required | Build and run a company network with AI, attack it only in your own lab, defend it, and build Sentinel, a security AI Worker that works around the clock while people approve every change | PCCD-F, then CCNA and SecAI+ |
 
-The book's [Practise in a bootcamp](https://agentfactory.panaversity.org/how-to-use-this-book/#practise-in-a-bootcamp) says which one fits you. All seven ask you to read [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/).
+The book's [Practise in a bootcamp](https://agentfactory.panaversity.org/how-to-use-this-book/#practise-in-a-bootcamp) says which one fits you. Bootcamps 1 to 7 ask you to read [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/).
 
 ### Three tracks, one AI workforce business
 
@@ -523,7 +558,7 @@ Most AI courses teach you to build agents. *The AI Agent Factory* teaches you to
 
 **Going further on track 3, and joining tracks 2 and 3:** bootcamp 5 makes the Academy's worker ambient and free of any one model, bootcamp 6 shows that a worker on Claude runtimes and one on an open stack are mostly the same bricks, and bootcamp 7 takes it into the physical world.
 
-**Where you go next.** To build for clients, go on to bootcamp 2, [Build and Sell MCP Apps](https://github.com/panaversity/learn-mcp) (see [What comes next](#what-comes-next) for what carries over). To start your own company, go straight to bootcamp 4, [The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup), which needs no other program first.
+**Where you go next.** To build for clients, go on to bootcamp 2, [Build and Sell MCP Apps](https://github.com/panaversity/learn-mcp) (see [What comes next](#what-comes-next) for what carries over). To start your own company, go straight to bootcamp 4, [The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup), which needs no other program first. This bootcamp is stage 1 of 4, AI-Assisted Builder. See the whole climb in the book's [AI-Native Engineer Roadmap](https://agentfactory.panaversity.org/fde-2027-master-plan/#the-ai-native-engineer-roadmap).
 
 ## License
 
