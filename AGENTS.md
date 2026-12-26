@@ -187,3 +187,7 @@ This repo is a student assignment. Learners **fork** it, work in their fork, and
 - Small, focused commits with descriptive messages, for example `step-17: tighten the Four-Part Brief prompts`.
 - Never commit real personal or company data, credentials or exported account data.
 - Don't rewrite published history.
+
+## Project instructions
+
+When you answer from a file, name the section and quote the exact line. If the files don't cover it, say so plainly.
